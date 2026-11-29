@@ -2,7 +2,7 @@
   "name": "server",
   "version": "1.0.0",
   "main": "index.js",
-  "repository": "https://github.com/IgrPhillipe/websockets.git",
+  "repository": "https://github.com/IgrPhillipe/socketio-chat-rooms.git",
   "author": "IgrPhillipe <IgrPhillipe@gmail.com>",
   "license": "MIT",
   "dependencies": {
