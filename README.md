@@ -1,4 +1,4 @@
-# WebSockets
+# Socket.IO Chat Rooms
 
 Real-time chat rooms over WebSockets: a React client creates rooms and exchanges messages through a Socket.IO server that keeps rooms and messages in memory.
 
@@ -21,8 +21,8 @@ Real-time chat rooms over WebSockets: a React client creates rooms and exchanges
 
 ### Installation
 ```bash
-git clone git@github.com:IgrPhillipe/websockets.git
-cd websockets/server
+git clone git@github.com:IgrPhillipe/socketio-chat-rooms.git
+cd socketio-chat-rooms/server
 yarn install
 cd ../client
 yarn install
