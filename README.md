@@ -41,7 +41,8 @@ yarn dev
 ```
 The status page is served at `/` and the chat at `/chat`. The client connects to `http://localhost:3001`.
 
-Other client scripts: `yarn build` (type-check and build), `yarn preview`.
+Other client scripts:
+- `yarn build` / `yarn preview`: type-check, build for production and serve the build
 
 ## Project Structure
 ```text
